@@ -264,3 +264,9 @@ That one was fairly simple.
 This one too can be saved to a file and put into the plugins directory.
 
 When next loading Microstation, all the newly created things will be loaded automatically and can be used like any built-in feature.
+
+## Removing Pugins
+
+Plugins can be removed by deleting them from the plugins folder.
+
+When a feature provided by a Plugin is still in use, it will automatically be removed the next time Microstation tries to access it.
