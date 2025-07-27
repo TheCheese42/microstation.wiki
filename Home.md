@@ -4,4 +4,4 @@ Welcome to the Microstation Wiki!
 
 ## Topics
 
-- [Plugins](../Plugins)
+- [Plugins](./Plugins)
